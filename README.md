@@ -1,9 +1,9 @@
 # 💫 About Me:
-<div align="center">
+<!-- <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&width=435&lines=Hi+there%2C+I'm+Fauzan!+👋;XR+%26+Game+Developer;Interactive+Simulations+Developer" alt="Typing SVG" />
   </a>
-</div>
+</div> -->
 
 <p align="center">
   I am a passionate developer focused on XR development, Game Development, and Interactive Simulations. I love bringing visual concepts to life through code.
@@ -47,12 +47,13 @@
 - 🔭 I’m currently working on XR interactive simulations and indie game projects.
 - 🌱 I’m currently expanding my skills in Unity XR Toolkit, WebGL optimization, and shader programming.
 - ⚡ Fun fact: I love pixel art, low-poly 3D modeling, and game jams!
+<!--
 - 📫 Reach out to me:
   
   <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://Gulfiar.itch.io"><img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-
+-->
 ---
 
 <p align="center">
