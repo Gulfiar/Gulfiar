@@ -6,7 +6,7 @@
 </div> -->
 
 <p align="center">
-  I am a passionate developer focused on XR development, Game Development, and Interactive Simulations. I love bringing visual concepts to life through code.
+  I am a passionate developer focused on XR development, Game Development, and Interactive Simulations.
 </p>
 
 ---
